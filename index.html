@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Drum Machine</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="drum-machine">
+      <h1>Drum Machine</h1>
+      <p class="instructions">Tap a pad or press its letter key.</p>
+
+      <div class="sound-panel">
+        <span class="sound-label">Sound</span>
+        <p id="display" role="status">Ready to play</p>
+      </div>
+
+      <div id="pad-bank" role="group" aria-label="Drum pads">
+        <button type="button" class="drum-pad" id="heater-1"
+                data-sound="Heater 1" aria-label="Q: Heater 1">Q<audio
+          class="clip" id="Q" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/Heater-1.mp3"></audio></button>
+
+        <button type="button" class="drum-pad" id="heater-2"
+                data-sound="Heater 2" aria-label="W: Heater 2">W<audio
+          class="clip" id="W" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/Heater-2.mp3"></audio></button>
+
+        <button type="button" class="drum-pad" id="heater-3"
+                data-sound="Heater 3" aria-label="E: Heater 3">E<audio
+          class="clip" id="E" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/Heater-3.mp3"></audio></button>
+
+        <button type="button" class="drum-pad" id="heater-4"
+                data-sound="Heater 4" aria-label="A: Heater 4">A<audio
+          class="clip" id="A" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/Heater-4_1.mp3"></audio></button>
+
+        <button type="button" class="drum-pad" id="clap"
+                data-sound="Clap" aria-label="S: Clap">S<audio
+          class="clip" id="S" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/Heater-6.mp3"></audio></button>
+
+        <button type="button" class="drum-pad" id="open-hi-hat"
+                data-sound="Open Hi-Hat" aria-label="D: Open Hi-Hat">D<audio
+          class="clip" id="D" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/Dsc_Oh.mp3"></audio></button>
+
+        <button type="button" class="drum-pad" id="kick-and-hat"
+                data-sound="Kick and Hat" aria-label="Z: Kick and Hat">Z<audio
+          class="clip" id="Z" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/Kick_n_Hat.mp3"></audio></button>
+
+        <button type="button" class="drum-pad" id="kick"
+                data-sound="Kick" aria-label="X: Kick">X<audio
+          class="clip" id="X" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/RP4_KICK_1.mp3"></audio></button>
+
+        <button type="button" class="drum-pad" id="closed-hi-hat"
+                data-sound="Closed Hi-Hat" aria-label="C: Closed Hi-Hat">C<audio
+          class="clip" id="C" preload="auto"
+          src="https://cdn.freecodecamp.org/curriculum/drum/Cev_H2.mp3"></audio></button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
